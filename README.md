@@ -158,17 +158,6 @@ Check the FPS readout in the dashboard footer. If it's low, try lowering `INFER_
 
 ---
 
-## Known limitations
-
-Being upfront about what this is and isn't:
-
-- **Single-session by design.** State (`latest_frame_bytes`, `latest_metrics`) is global, so it's built for one camera feeding one dashboard, not multiple concurrent viewers or camera sources.
-- **No authentication.** Fine on `localhost`; don't expose this directly to the open internet without adding some.
-- **No automated tests wired up yet** for the detection logic — the `tests/` folder exists but isn't part of this review.
-- **Threshold values are reasonable defaults, not calibrated against real driver data.** Tune them for your setup, lighting, and camera placement.
-
----
-
 ## Roadmap ideas
 
 - Per-session/per-client state instead of global singletons, to support multiple viewers
